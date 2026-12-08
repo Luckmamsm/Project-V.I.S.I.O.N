@@ -13,12 +13,12 @@ jobs:
       - name: Checkout Project V.I.S.I.O.N.
         uses: actions/checkout@v4
 
-      - name: Extract ZIP if uploaded
+      - name: Extract ZIP and patch Kotlin regex
         run: |
           if [ -f "Project_VISION_Android_Native.zip" ]; then
             unzip -o Project_VISION_Android_Native.zip
           fi
-          ls -la
+          find . -name "VisionVoiceEngine.kt" -exec sed -i 's/Regex("\\s+")/Regex("\\\\s+")/g' {} +
 
       - name: Set up JDK 17
         uses: actions/setup-java@v4
@@ -40,12 +40,7 @@ jobs:
       - name: Compile Native C++ & Kotlin APK
         run: |
           SETTINGS_FILE=$(find . -name "settings.gradle.kts" | head -n 1)
-          if [ -z "$SETTINGS_FILE" ]; then
-            echo "ERROR: Could not find settings.gradle.kts. Please upload Project_VISION_Android_Native.zip to the repository."
-            exit 1
-          fi
           PROJECT_DIR=$(dirname "$SETTINGS_FILE")
-          echo "Building project in: $PROJECT_DIR"
           cd "$PROJECT_DIR"
           gradle assembleDebug --no-daemon
 
