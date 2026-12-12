@@ -1,10 +1,10 @@
 <div align="center">
 
-  <img src="assets/1797086826637.png" alt="Project V.I.S.I.O.N. Banner" width="100%" />
+  <img src="assets/1797086827568.png" alt="Project V.I.S.I.O.N. Banner" width="100%" />
 
   <br />
 
-  <img src="assets/logo.png" alt="V.I.S.I.O.N. Logo" width="120" />
+  <img src="assets/1797086826637.png" alt="V.I.S.I.O.N. Logo" width="120" />
 
   <h1>V.I.S.I.O.N.</h1>
   <p><strong>100% Offline, On-Device Neural AI Assistant for Android</strong></p>
