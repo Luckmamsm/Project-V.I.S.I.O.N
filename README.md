@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="assets/banner.png" alt="Project V.I.S.I.O.N. Banner" width="100%" />
+  <img src="assets/1797086826637.png" alt="Project V.I.S.I.O.N. Banner" width="100%" />
 
   <br />
 
