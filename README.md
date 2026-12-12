@@ -1,8 +1,8 @@
 <div align="center">
 
-  <img src="assets/1797086827568.png" alt="Project V.I.S.I.O.N. Banner" width="100%" />
+  
 
-  <br />
+  
 
   <img src="assets/1797086826637.png" alt="V.I.S.I.O.N. Logo" width="120" />
 
