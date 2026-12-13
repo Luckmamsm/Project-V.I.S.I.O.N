@@ -29,7 +29,7 @@
 ## Live Interface Preview
 
 <div align="center">
-  <img src="assets/screenshot.jpg" alt="V.I.S.I.O.N. Live Offline Core HUD" width="320" />
+  <img src="assets/Screenshot_2026-12-12-20-12-51-37_a93df41346221ead39ae6b3d506534a1.jpg" alt="V.I.S.I.O.N. Live Offline Core HUD" width="320" />
   <br />
   <sub><em>Live on-device inference running <code>smollm2-360m-instruct-q8_0.gguf</code> on Android</em></sub>
 </div>
